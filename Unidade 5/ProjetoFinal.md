@@ -4,7 +4,7 @@
 
 **Backlog do produto — requisitos, histórias de usuário e critérios de aceitação da plataforma web.**
 
-[![Projeto](https://img.shields.io/badge/Projeto-PK_Estética_Automotiva-39FF88?style=for-the-badge&logo=github&logoColor=black)](https://github.com/LucasOlvrAndrade/estetica-marques)
+[![Projeto](https://img.shields.io/badge/Projeto-Estética_Marques-39FF88?style=for-the-badge&logo=github&logoColor=black)](https://github.com/LucasOlvrAndrade/estetica-marques)
 [![Disciplina](https://img.shields.io/badge/Disciplina-Engenharia_de_Requisitos-111111?style=for-the-badge)](../)
 [![Unidade](https://img.shields.io/badge/Unidade-5-39FF88?style=for-the-badge&logoColor=black)](../)
 
