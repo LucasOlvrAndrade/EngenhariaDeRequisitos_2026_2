@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🏎️ PK Estética Automotiva
+# 🏎️ Estética Marques
 
 **Backlog do produto — requisitos, histórias de usuário e critérios de aceitação da plataforma web.**
 
